@@ -1,5 +1,3 @@
-# Complaint-and-Feedback-Analysis
-Customer service analysis
 Customer Complaints Data Analysis (ReadMe) And Recommendation Document 
 
 This document presents insights generated from analyzing customer complaint data using SQL queries and visualizations built in Power BI via DirectQuery. The analysis is organized by tasks and focuses on generating actionable insights for Both Technical and non-technical stakeholders.
